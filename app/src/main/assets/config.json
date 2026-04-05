@@ -1,0 +1,39 @@
+{
+  "fractal": {
+    "power": 8.0,
+    "dimensionRange": [1.3, 1.5],
+    "maxIterations": 64,
+    "frameBudgetMs": 16.0
+  },
+  "vection": {
+    "velocityConstant": 0.3,
+    "scaleWrapThreshold": 100.0
+  },
+  "input": {
+    "mass": 2.0,
+    "damping": 8.0,
+    "stiffness": 0.5,
+    "touchSensitivity": 0.001,
+    "minTransitionDurationMs": 300
+  },
+  "visual": {
+    "luminancePulseHz": 0.15,
+    "luminancePulseAmplitude": 0.05,
+    "vignetteBase": 0.3,
+    "vignetteRange": 0.2
+  },
+  "audio": {
+    "pinkNoiseVolume": 0.15,
+    "binauralCarrierHz": 200.0,
+    "binauralBeatHz": 10.0,
+    "binauralVolume": 0.08,
+    "binauralEnabled": true,
+    "lpfCutoffRange": [200.0, 4000.0],
+    "lpfResonance": 4.0
+  },
+  "thermal": {
+    "throttleModerate": 1.5,
+    "throttleSevere": 2.5,
+    "maxMemoryMB": 50
+  }
+}
